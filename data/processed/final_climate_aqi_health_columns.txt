@@ -1,0 +1,41 @@
+Column List for Final Dataset (AQI + Health + Weather)
+================================================================================
+
+1. week_start
+2. week_end
+3. visit_type
+4. respiratory_category
+5. respiratory_percent
+6. record_count
+7. mmwr_year
+8. mmwr_week
+9. aqi_mean
+10. aqi_max
+11. aqi_median
+12. aqi_std
+13. days_reported
+14. coverage_ratio
+15. num_sites_reporting_mean
+16. tavg_mean
+17. tmax_mean
+18. tmin_mean
+19. prcp_sum
+20. wind_speed_mean
+21. wind_dir_2min_mean
+22. wind_dir_5sec_mean
+23. wind_speed_2min_mean
+24. wind_speed_5sec_mean
+25. aqi_mean_lag_1
+26. aqi_mean_lag_2
+27. aqi_mean_lag_3
+28. aqi_mean_lag_4
+29. respiratory_percent_lag_1
+30. respiratory_percent_lag_2
+31. aqi_mean_roll_mean_4w
+32. aqi_mean_roll_mean_8w
+33. month
+34. year
+35. season_derived
+36. week_of_year
+37. aqi_category
+38. is_missing_aqi
